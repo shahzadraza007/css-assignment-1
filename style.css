@@ -1,0 +1,22 @@
+body{background:linear-gradient(yellow,orange);
+ba}
+#a1{
+    color: azure;
+    text-align: center;
+width: 40%;
+margin:auto}
+    
+    
+
+h1{background:black;
+text-align: center;
+color: azure;}
+div{border-bottom-width:20px;
+    background:linear-gradient(40deg,rgb(0, 157, 255),aqua);
+    border-bottom:50px color-mix(in lch longer hue, aqua 30%, );
+    
+    border-bottom-color: aqua;
+    height: 25%;
+    width: 200px; 
+    margin:auto;
+}
